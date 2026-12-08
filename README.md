@@ -1,12 +1,8 @@
 <h1 align="center">Gokul Kannan Ganesamoorthy</h1>
 
-<p align="center">
-  <strong>Digital Experience Designer</strong>
-</p>
+<p align="center"><sub>கோகுல் கண்ணன் கணேசமூர்த்தி</sub></p>
 
-<p align="center">
-  Designing digital experiences that people notice, use and remember.
-</p>
+<p align="center"><strong>Digital Experience Designer</strong></p>
 
 <p align="center">
   <a href="https://gokulkannanganesamoorthy.dev">Website</a>
@@ -18,64 +14,33 @@
 
 <br />
 
----
+At fifteen, I opened Figma.  
+I never quite closed it.
 
-## About
+Frames turned into code.  
+Code turned into pages people could touch.  
+Three companies sharpened the craft.
 
-I don't just design interfaces.
-
-I design how things feel when no one is looking.
-
+Now I design how things feel when no one is looking.  
 The pause before a click.  
-The silence between transitions.  
-The invisible architecture of attention.
+The silence between transitions.
 
-I work at the intersection of **strategy, design and technology** - turning ideas into digital experiences that feel considered, distinctive and built to last.
+For brands of every shape,  
+and for the people who design places.
 
-Websites are my kind of Netflix.
-
-You watch Netflix.  
-I build websites.
-
-<br />
-
-## What I Make
-
-**Digital Experiences**  
-Websites and digital products built around interaction, motion and identity.
-
-**Custom CRM**  
-Purpose-built systems designed around how your business actually works.
-
-**Custom ERP**  
-Connected business systems that replace fragmented workflows with something made for you.
-
-<br />
-
-
----
-
-## How I Work
-
-**Observe → Define → Design → Build → Refine**
-
-I care about the details people don't consciously notice.
-
-Spacing.  
-Timing.  
-Movement.  
-Hierarchy.  
-Performance.  
-The feeling between interactions.
-
+Pull, not push.  
 Every pixel is a decision.
 
 <br />
 
-## The Stack
+**I make**  
+Digital experiences · Custom CRM · Custom ERP
 
-```text
-React        TypeScript        Next.js
-JavaScript   Python            Node.js
-GSAP         Framer Motion     Tailwind
-Figma        Git               Linux
+**I use**  
+Figma · React · Next.js · TypeScript · GSAP · Framer Motion · Node.js · Python
+
+<br />
+
+<p align="center">
+  <sub>You watch Netflix. I build websites.<br />வணக்கம்.</sub>
+</p>
